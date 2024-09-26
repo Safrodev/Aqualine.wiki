@@ -5,4 +5,4 @@ This wiki mainly covers technical content for modpack creators or those wishing 
 
 # Why Rarity System?
 
-Instead of using integer weight values, Aqualien uses a rarity system to simplify the loot creation process. This allows those with less technical experience to be able to customize the mod to their liking. 
+Instead of using integer weight values, Aqualine uses a rarity system to simplify the loot creation process. This allows those with less technical experience to be able to customize the mod to their liking. 
