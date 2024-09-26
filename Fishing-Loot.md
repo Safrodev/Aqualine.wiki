@@ -4,7 +4,7 @@ To add your own fishing loot to the pool, simply create a datapack and the direc
 
 # Fishing Results
 
-Fishing loot JSON files take in different values depending on what is being added. See the table below and make sure to include all required fields.
+Fishing loot JSON files take in different values depending on what is being added. See the table below and make sure to include all required fields. Additionally, all fishing results support NeoForge data load conditions.
 
 | Field | Value | Required |
 | ----- | ----- | -------- |
