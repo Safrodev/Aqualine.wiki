@@ -26,8 +26,8 @@ Fishing loot JSON files take in different values depending on what is being adde
 ```
 {
   "type": "entity",
-  "entity": "minecraft:drowned",
-  "rarity": "uncommon"
+  "entity": "minecraft:guardian",
+  "rarity": "rare"
 }
 ```
 
