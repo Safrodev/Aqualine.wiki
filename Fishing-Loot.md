@@ -9,3 +9,25 @@ Fishing loot JSON files take in different values depending on what is being adde
 | Field | Value | Required |
 | ----- | ----- | -------- |
 | type  | `item`, `entity`, or `enchanted_item` | Yes |
+
+# Examples
+```
+{
+  "type": "item",
+  "item": "minecraft:bone",
+  "rarity": "uncommon",
+  "count": {
+    "min_inclusive": 1,
+    "max_inclusive": 3
+  }
+}
+```
+
+```
+{
+  "type": "entity",
+  "entity": "minecraft:drowned",
+  "rarity": "uncommon"
+}
+```
+
