@@ -1,0 +1,11 @@
+# Datapack
+
+To add your own fishing loot to the pool, simply create a datapack and the directory `yourmodid/fishing`. All JSON files added to this directory will be automatically read by Aqualine and added to the loot pool.
+
+# Fishing Results
+
+Fishing loot JSON files take in different values depending on what is being added. See the table below and make sure to include all required fields.
+
+| Field | Value | Required |
+| ----- | ----- | -------- |
+| type  | `item`, `entity`, or `enchanted_item` | Yes |
