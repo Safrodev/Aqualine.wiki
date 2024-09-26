@@ -12,7 +12,9 @@ Fishing loot JSON files take in different values depending on what is being adde
 | rarity | `common`, `uncommon`, `rare`, or `legendary` | Yes |
 | item | any item id (Ex. minecraft:stone) | Yes, for items |
 | entity | any entity id (Ex. minecraft:zombie) | Yes, for entities |
-| count | a JSON object that takes a `min_inclusive` and `max_inclusive` value | No, only works for items and enchanted items |
+| count | a JSON object that takes a `min_inclusive` and `max_inclusive` value | No; only works for items and enchanted items |
+| levels | a decimal value representing the enchanting max levels (for enchanting power) | Yes, for enchanted items |
+| tag | any enchantment tag (Ex. minecraft:on_random_loot) | Yes, for enchanted items |
 
 
 # Examples
@@ -33,6 +35,16 @@ Fishing loot JSON files take in different values depending on what is being adde
   "type": "entity",
   "entity": "minecraft:guardian",
   "rarity": "rare"
+}
+```
+
+```
+{
+  "type": "enchanted_item",
+  "item": "minecraft:bow",
+  "rarity": "legendary",
+  "levels": 28.0,
+  "tag": "minecraft:on_random_loot"
 }
 ```
 
