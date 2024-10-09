@@ -48,5 +48,5 @@ Fishing loot JSON files take in different values depending on what is being adde
 }
 ```
 
-More examples [here](https://github.com/Safrodev/Aqualine/tree/main/src/main/resources/data/aqualine/fishing)
+### More examples [here](https://github.com/Safrodev/Aqualine/tree/main/src/main/resources/data/aqualine/fishing)
 
